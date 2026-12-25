@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Harshita Kumar Arora. I'm into building things people actually use."></p>
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="Welcome to Harshita's Gallery. I'm into building things people actually use."></p>
 
 <p align="center">
 <a href="#the-collection">Collection</a> · <a href="#experience">Experience</a> · <a href="#materials">Materials</a> · <a href="#in-the-studio">In the studio</a> · <a href="#activity">Activity</a> · <a href="#say-hello">Say hello</a>
@@ -81,11 +81,13 @@ CS undergrad. I mostly build AI and web stuff, and spend too long on the UI.
 
 ## Experience
 
-| Role | Where | What I did |
-| :-- | :-- | :-- |
-| **AI Intern** | Zapbuild | Built a logo classifier and a face mask detection system with OpenCV and YOLO |
-| **SDE Intern** | Raio Quantum | Designed APIs for ScrapeFlow, a data-extraction platform, and worked on workflows for KaamSetu |
-| **QA & Testing Intern** | Clinixs | Functional and regression testing of healthcare workflows |
+<table>
+<tr>
+<td width="33%" valign="top"><img src="./assets/zapbuild.svg" width="100%" alt=""><p><b>AI Intern</b><br><sub><i>Zapbuild</i></sub></p><p>Built a logo classifier and a face mask detection system with OpenCV and YOLO.</p></td>
+<td width="33%" valign="top"><img src="./assets/raio.svg" width="100%" alt=""><p><b>SDE Intern</b><br><sub><i>Raio Quantum</i></sub></p><p>Designed APIs for ScrapeFlow, a data-extraction platform, and worked on workflows for KaamSetu.</p></td>
+<td width="33%" valign="top"><img src="./assets/clinixs.svg" width="100%" alt=""><p><b>QA &amp; Testing Intern</b><br><sub><i>Clinixs</i></sub></p><p>Functional and regression testing of healthcare workflows.</p></td>
+</tr>
+</table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
@@ -95,7 +97,7 @@ CS undergrad. I mostly build AI and web stuff, and spend too long on the UI.
 <b>Languages</b><br><img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts&theme=dark" alt="cpp, java, py, js, ts"><br><br>
 <b>Web and data</b><br><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi,postgres,mysql,sqlite,prisma&theme=dark" alt="react, nextjs, tailwind, fastapi, postgres, mysql, sqlite, prisma"><br><br>
 <b>AI and machine learning</b><br>
-<img src="https://img.shields.io/badge/PyTorch-0B0C2A?style=flat-square&logo=pytorch&logoColor=D4AF37" alt="PyTorch"> <img src="https://img.shields.io/badge/OpenCV-0B0C2A?style=flat-square&logo=opencv&logoColor=D4AF37" alt="OpenCV"> <img src="https://img.shields.io/badge/YOLO-0B0C2A?style=flat-square&logo=yolo&logoColor=D4AF37" alt="YOLO"> <img src="https://img.shields.io/badge/Diffusers-0B0C2A?style=flat-square" alt="Diffusers"> <img src="https://img.shields.io/badge/ControlNet-0B0C2A?style=flat-square" alt="ControlNet"><br><br>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch, OpenCV"> <img src="./assets/tile-yolo.svg" width="48" alt="YOLO"> <img src="./assets/tile-diffusers.svg" width="48" alt="Diffusers"> <img src="./assets/tile-controlnet.svg" width="48" alt="ControlNet"><br><br>
 <b>Tools</b><br><img src="https://skillicons.dev/icons?i=git,github,docker,figma&theme=dark" alt="git, github, docker, figma">
 </p>
 
@@ -113,14 +115,14 @@ CS undergrad. I mostly build AI and web stuff, and spend too long on the UI.
 ## Activity
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshita445&show_icons=true&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E" alt="GitHub stats">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita445&layout=compact&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E" alt="Top languages">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshita445&show_icons=true&hide_rank=true&hide=stars&card_width=400&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E" alt="GitHub stats">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita445&layout=compact&hide=jupyter%20notebook&card_width=400&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E" alt="Top languages">
 </p>
 <p align="center">
-<img width="70%" src="https://streak-stats.demolab.com/?user=Harshita445&background=0B0C2A&stroke=2D1B4E&border=2D1B4E&ring=D4AF37&fire=D4AF37&currStreakNum=E8E8E8&sideNums=E8E8E8&currStreakLabel=D4AF37&sideLabels=E8E8E8&dates=E8E8E8" alt="Contribution streak">
+<img width="90%" src="https://streak-stats.demolab.com/?user=Harshita445&background=0B0C2A&stroke=2D1B4E&border=2D1B4E&ring=D4AF37&fire=D4AF37&currStreakNum=E8E8E8&sideNums=E8E8E8&currStreakLabel=D4AF37&sideLabels=E8E8E8&dates=E8E8E8" alt="Contribution streak">
 </p>
 <p align="center">
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshita445&bg_color=0B0C2A&color=D4AF37&line=D4AF37&point=E8E8E8&hide_border=true" alt="Contribution graph">
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshita445&theme=github_dark" alt="Contributions over the last year">
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
@@ -128,9 +130,9 @@ CS undergrad. I mostly build AI and web stuff, and spend too long on the UI.
 ## Say Hello
 
 <p align="center">
-<a href="mailto:harshitak0456@gmail.com"><img src="https://img.shields.io/badge/Email-0B0C2A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"></a>
-<a href="https://www.linkedin.com/in/harshita-kumar-arora/"><img src="https://img.shields.io/badge/LinkedIn-0B0C2A?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn"></a>
-<a href="https://dev.to/harshita445"><img src="https://img.shields.io/badge/dev.to-0B0C2A?style=for-the-badge&logo=devdotto&logoColor=D4AF37" alt="dev.to"></a>
+<a href="mailto:harshitak0456@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email"></a>&nbsp;
+<a href="https://www.linkedin.com/in/harshita-kumar-arora/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>&nbsp;
+<a href="https://dev.to/harshita445"><img src="https://skillicons.dev/icons?i=devto&theme=dark" alt="dev.to"></a>
 </p>
 
 <p align="center"><sub>✦ thanks for walking through ✦</sub></p>
