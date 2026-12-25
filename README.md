@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Welcome to Harshita's Gallery."></p>
+<p align="center"><img src="./assets/gallery-banner.svg" width="100%" alt="Welcome to Harshita's Gallery."></p>
 
 <p align="center">
 <a href="#the-collection">Collection</a> · <a href="#experience">Experience</a> · <a href="#materials">Materials</a> · <a href="#in-the-studio">In the studio</a> · <a href="#activity">Activity</a> · <a href="#say-hello">Say hello</a>
