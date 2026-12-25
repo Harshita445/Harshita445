@@ -1,215 +1,136 @@
-<div align="center">
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="Harshita Kumar Arora. I'm into building things people actually use."></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0C2A,50:1B1B3A,100:2D1B4E&height=230&section=header&text=Harshita%20Kumar%20Arora&fontSize=44&fontColor=D4AF37&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%40%20Thapar%20Institute&descAlignY=58&descSize=16&descColor=E8E8E8"/>
+<p align="center">
+<a href="#the-collection">Collection</a> · <a href="#experience">Experience</a> · <a href="#materials">Materials</a> · <a href="#in-the-studio">In the studio</a> · <a href="#activity">Activity</a> · <a href="#say-hello">Say hello</a>
+</p>
 
-<svg width="70%" height="50" viewBox="0 0 1200 50">
-  <path d="M20 30 L160 15 L340 35 L520 12 L700 32 L880 18 L1060 30 L1180 20" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.35" fill="none"/>
-  <circle cx="20" cy="30" r="1.5" fill="#F4E5A1"/>
-  <circle cx="160" cy="15" r="2.3" fill="#F4E5A1"/>
-  <circle cx="340" cy="35" r="2" fill="#F4E5A1"/>
-  <circle cx="520" cy="12" r="2.5" fill="#F4E5A1"/>
-  <circle cx="700" cy="32" r="2" fill="#F4E5A1"/>
-  <circle cx="880" cy="18" r="2.3" fill="#F4E5A1"/>
-  <circle cx="1060" cy="30" r="2" fill="#F4E5A1"/>
-  <circle cx="1180" cy="20" r="1.7" fill="#F4E5A1"/>
-  <circle cx="90" cy="12" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="250" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="430" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="610" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="790" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="970" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="1130" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-</svg>
+CS undergrad. I mostly build AI and web stuff, and spend too long on the UI.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=D4AF37&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;AI+%2F+ML+%2F+Computer+Vision;I+build+things+people+actually+use" alt="Typing SVG" />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-<br/>
+## The Collection
 
-<a href="#about-me">About</a> ·
-<a href="#tech-stack">Tech Stack</a> ·
-<a href="#projects">Projects</a> ·
-<a href="#github-activity">Activity</a> ·
-<a href="#connect">Connect</a>
+<img src="./assets/aftercall.svg" width="100%" alt="Aftercall artwork">
 
-</div>
+<p><sub>No. 01 · featured</sub><br>
+<b>Aftercall</b>: verify what your agents actually changed.<br>
+<sub><i>Python · SQLite · Sentry agent tracing · Ollama · Three.js</i></sub></p>
 
-<br/>
+<p>Stopping an agent doesn't stop work an external service has already accepted. Aftercall is a local research sandbox that checks what really happened after a cancellation and recovers what safely can be, with human approval.</p>
 
-## About Me
-I'm a Computer Engineering student who enjoys building things and figuring out how they work!!
-Lately, I've been spending most of my time working with web technologies, AI, and computer vision. I like taking an idea from a rough sketch to something people can actually interact with, whether that's a platform, a tool, or just a side project that started from a random thought.
-When I'm not building, I'm usually learning something new, refining old projects, or hyperfixating on a new hobby.
+<p><a href="https://github.com/Harshita445/aftercall">Code</a> · <a href="https://dev.to/harshita445/i-stopped-my-ai-agent-its-payment-still-went-through-49pm">Read the story</a></p>
 
-<div align="center">
-<svg width="70%" height="50" viewBox="0 0 1200 50">
-  <path d="M20 30 L160 15 L340 35 L520 12 L700 32 L880 18 L1060 30 L1180 20" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.35" fill="none"/>
-  <circle cx="20" cy="30" r="1.5" fill="#F4E5A1"/>
-  <circle cx="160" cy="15" r="2.3" fill="#F4E5A1"/>
-  <circle cx="340" cy="35" r="2" fill="#F4E5A1"/>
-  <circle cx="520" cy="12" r="2.5" fill="#F4E5A1"/>
-  <circle cx="700" cy="32" r="2" fill="#F4E5A1"/>
-  <circle cx="880" cy="18" r="2.3" fill="#F4E5A1"/>
-  <circle cx="1060" cy="30" r="2" fill="#F4E5A1"/>
-  <circle cx="1180" cy="20" r="1.7" fill="#F4E5A1"/>
-  <circle cx="90" cy="12" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="250" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="430" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="610" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="790" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="970" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="1130" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-</svg>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/graveyard.svg" width="100%" alt="Digital Graveyard artwork">
+<p><sub>No. 02</sub><br>
+<b>Digital Graveyard</b><br>
+<sub><i>Next.js · PostgreSQL · Prisma · GitHub API</i></sub></p>
+<p>Finds abandoned open-source projects you are allowed to revive, shows why each one died, and helps you bring it back. A team project; my part is UI/UX and frontend.</p>
+<p><a href="https://digitalgraveyard.cv">Visit</a> · <a href="https://github.com/Harshita445/digital_graveyard_swe">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/agrinegotiate.svg" width="100%" alt="AgriNegotiate artwork">
+<p><sub>No. 03</sub><br>
+<b>AgriNegotiate</b><br>
+<sub><i>Python · multi-agent reinforcement learning</i></sub></p>
+<p>A benchmark for fair, delay-tolerant price negotiation between farmer and buyer agents. Built with Jasmine; simulation only so far.</p>
+<p><a href="https://agrinegotiate.cv">Visit</a> · <a href="https://github.com/Harshita445/agrinegotiate">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/ecoevolve.svg" width="100%" alt="EcoEvolve artwork">
+<p><sub>No. 04</sub><br>
+<b>EcoEvolve</b><br>
+<sub><i>Core Java · Swing / Java2D · JDBC · SQLite</i></sub></p>
+<p>A game that teaches natural selection with garden bugs. You breed them, change the weather and watch which traits survive.</p>
+<p><sub>Private repository, happy to walk you through it</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/alumly.svg" width="100%" alt="Alumly artwork">
+<p><sub>No. 05</sub><br>
+<b>Alumly</b><br>
+<sub><i>Next.js · FastAPI · PostgreSQL</i></sub></p>
+<p>A mentorship platform that connects students with alumni for guidance, networking and career support.</p>
+<p><a href="https://github.com/Harshita445/alumly">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/stellr.svg" width="100%" alt="Stellr artwork">
+<p><sub>No. 06</sub><br>
+<b>Stellr</b><br>
+<sub><i>Next.js · FastAPI · PostgreSQL</i></sub></p>
+<p>Compares timetables between friends and instantly finds the free periods you share.</p>
+<p><a href="https://github.com/Harshita445/Stellr">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/verve.svg" width="100%" alt="Verve artwork">
+<p><sub>No. 07</sub><br>
+<b>Verve</b><br>
+<sub><i>Next.js · FastAPI · PostgreSQL</i></sub></p>
+<p>A communication gym for public speaking, storytelling, debate and interviews, with AI-powered feedback.</p>
+<p><a href="https://github.com/Harshita445/verve_ver2">Code</a></p>
+</td>
+</tr>
+</table>
 
-## Tech Stack
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-<div align="center">
+## Experience
 
-**Languages**
+| Role | Where | What I did |
+| :-- | :-- | :-- |
+| **AI Intern** | Zapbuild | Built a logo classifier and a face mask detection system with OpenCV and YOLO |
+| **SDE Intern** | Raio Quantum | Designed APIs for ScrapeFlow, a data-extraction platform, and worked on workflows for KaamSetu |
+| **QA & Testing Intern** | Clinixs | Functional and regression testing of healthcare workflows |
 
-<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,mysql&theme=dark" />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-**Frameworks**
+## Materials
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi&theme=dark" />
+<p align="center">
+<b>Languages</b><br><img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts&theme=dark" alt="cpp, java, py, js, ts"><br><br>
+<b>Web and data</b><br><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi,postgres,mysql,sqlite,prisma&theme=dark" alt="react, nextjs, tailwind, fastapi, postgres, mysql, sqlite, prisma"><br><br>
+<b>AI and machine learning</b><br>
+<img src="https://img.shields.io/badge/PyTorch-0B0C2A?style=flat-square&logo=pytorch&logoColor=D4AF37" alt="PyTorch"> <img src="https://img.shields.io/badge/OpenCV-0B0C2A?style=flat-square&logo=opencv&logoColor=D4AF37" alt="OpenCV"> <img src="https://img.shields.io/badge/YOLO-0B0C2A?style=flat-square&logo=yolo&logoColor=D4AF37" alt="YOLO"> <img src="https://img.shields.io/badge/Diffusers-0B0C2A?style=flat-square" alt="Diffusers"> <img src="https://img.shields.io/badge/ControlNet-0B0C2A?style=flat-square" alt="ControlNet"><br><br>
+<b>Tools</b><br><img src="https://skillicons.dev/icons?i=git,github,docker,figma&theme=dark" alt="git, github, docker, figma">
+</p>
 
-**AI & Machine Learning**
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-<img src="https://img.shields.io/badge/PyTorch-0B0C2A?style=flat-square&logo=pytorch&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/OpenCV-0B0C2A?style=flat-square&logo=opencv&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/YOLO-0B0C2A?style=flat-square&logo=yolo&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/Diffusers-0B0C2A?style=flat-square&logoColor=D4AF37"/>
-<img src="https://img.shields.io/badge/ControlNet-0B0C2A?style=flat-square&logoColor=D4AF37"/>
+## In the Studio
 
-**Tools**
+- **Building:** agentic systems that can be checked, not just trusted
+- **Learning:** RAG and Google Cloud
+- **Writing:** [I stopped my AI agent. Its payment still went through.](https://dev.to/harshita445/i-stopped-my-ai-agent-its-payment-still-went-through-49pm)
+- **Off the clock:** music, art, and whichever new hobby I'm currently hyperfixating on
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,sqlite&theme=dark" />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-</div>
+## Activity
 
-<div align="center">
-<svg width="70%" height="50" viewBox="0 0 1200 50">
-  <path d="M20 30 L160 15 L340 35 L520 12 L700 32 L880 18 L1060 30 L1180 20" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.35" fill="none"/>
-  <circle cx="20" cy="30" r="1.5" fill="#F4E5A1"/>
-  <circle cx="160" cy="15" r="2.3" fill="#F4E5A1"/>
-  <circle cx="340" cy="35" r="2" fill="#F4E5A1"/>
-  <circle cx="520" cy="12" r="2.5" fill="#F4E5A1"/>
-  <circle cx="700" cy="32" r="2" fill="#F4E5A1"/>
-  <circle cx="880" cy="18" r="2.3" fill="#F4E5A1"/>
-  <circle cx="1060" cy="30" r="2" fill="#F4E5A1"/>
-  <circle cx="1180" cy="20" r="1.7" fill="#F4E5A1"/>
-  <circle cx="90" cy="12" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="250" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="430" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="610" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="790" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="970" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="1130" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-</svg>
-</div>
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshita445&show_icons=true&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E" alt="GitHub stats">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita445&layout=compact&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E" alt="Top languages">
+</p>
+<p align="center">
+<img width="70%" src="https://streak-stats.demolab.com/?user=Harshita445&background=0B0C2A&stroke=2D1B4E&border=2D1B4E&ring=D4AF37&fire=D4AF37&currStreakNum=E8E8E8&sideNums=E8E8E8&currStreakLabel=D4AF37&sideLabels=E8E8E8&dates=E8E8E8" alt="Contribution streak">
+</p>
+<p align="center">
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshita445&bg_color=0B0C2A&color=D4AF37&line=D4AF37&point=E8E8E8&hide_border=true" alt="Contribution graph">
+</p>
 
-## Projects
+<p align="center"><img src="./assets/divider.svg" width="100%" alt=""></p>
 
-### ✦ Alumly
-An alumni mentorship platform that connects students with alumni for guidance, networking, and career support.
+## Say Hello
 
-- Matches students with alumni based on shared interests and career paths
-- Built around ongoing mentorship, not one-off introductions
-- Focused on making career support and networking accessible to students who don't have industry connections yet
+<p align="center">
+<a href="mailto:harshitak0456@gmail.com"><img src="https://img.shields.io/badge/Email-0B0C2A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"></a>
+<a href="https://www.linkedin.com/in/harshita-kumar-arora/"><img src="https://img.shields.io/badge/LinkedIn-0B0C2A?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn"></a>
+<a href="https://dev.to/harshita445"><img src="https://img.shields.io/badge/dev.to-0B0C2A?style=for-the-badge&logo=devdotto&logoColor=D4AF37" alt="dev.to"></a>
+</p>
 
-`React` `Next.js` `FastAPI` `SQLite`
-
-<br/>
-
-### ✦ Verve
-A communication training platform for building stronger speaking skills through structured, repeated practice.
-
-- Covers public speaking, storytelling, debate, and interview prep in one place
-- Built around consistent practice rather than one-time tips
-- Gives feedback that's meant to be acted on, not just read
-
-<br/>
-
-### ✦ Stellr
-A timetable companion that compares schedules between friends and finds shared free periods automatically.
-
-- Solves a genuinely annoying problem: manually comparing timetables to find a common free slot
-- Instantly surfaces overlapping free time between multiple people's schedules
-- Makes planning study sessions, group work, and meetups a lot less painful
-
-<div align="center">
-<svg width="70%" height="50" viewBox="0 0 1200 50">
-  <path d="M20 30 L160 15 L340 35 L520 12 L700 32 L880 18 L1060 30 L1180 20" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.35" fill="none"/>
-  <circle cx="20" cy="30" r="1.5" fill="#F4E5A1"/>
-  <circle cx="160" cy="15" r="2.3" fill="#F4E5A1"/>
-  <circle cx="340" cy="35" r="2" fill="#F4E5A1"/>
-  <circle cx="520" cy="12" r="2.5" fill="#F4E5A1"/>
-  <circle cx="700" cy="32" r="2" fill="#F4E5A1"/>
-  <circle cx="880" cy="18" r="2.3" fill="#F4E5A1"/>
-  <circle cx="1060" cy="30" r="2" fill="#F4E5A1"/>
-  <circle cx="1180" cy="20" r="1.7" fill="#F4E5A1"/>
-  <circle cx="90" cy="12" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="250" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="430" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="610" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="790" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="970" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="1130" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-</svg>
-</div>
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshita445&show_icons=true&theme=dark&bg_color=0B0C2A&title_color=D4AF37&icon_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E&hide_border=false" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita445&layout=compact&theme=dark&bg_color=0B0C2A&title_color=D4AF37&text_color=E8E8E8&border_color=2D1B4E&hide_border=false" />
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Harshita445&theme=dark&background=0B0C2A&stroke=2D1B4E&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E8E8E8&dates=E8E8E8&hide_border=false" />
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshita445&theme=react-dark&bg_color=0B0C2A&color=D4AF37&line=D4AF37&point=E8E8E8&hide_border=true" />
-
-</div>
-
-<div align="center">
-<svg width="70%" height="50" viewBox="0 0 1200 50">
-  <path d="M20 30 L160 15 L340 35 L520 12 L700 32 L880 18 L1060 30 L1180 20" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.35" fill="none"/>
-  <circle cx="20" cy="30" r="1.5" fill="#F4E5A1"/>
-  <circle cx="160" cy="15" r="2.3" fill="#F4E5A1"/>
-  <circle cx="340" cy="35" r="2" fill="#F4E5A1"/>
-  <circle cx="520" cy="12" r="2.5" fill="#F4E5A1"/>
-  <circle cx="700" cy="32" r="2" fill="#F4E5A1"/>
-  <circle cx="880" cy="18" r="2.3" fill="#F4E5A1"/>
-  <circle cx="1060" cy="30" r="2" fill="#F4E5A1"/>
-  <circle cx="1180" cy="20" r="1.7" fill="#F4E5A1"/>
-  <circle cx="90" cy="12" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="250" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="430" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="610" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="790" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="970" cy="42" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-  <circle cx="1130" cy="8" r="0.9" fill="#E8E8E8" opacity="0.3"/>
-</svg>
-</div>
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:harshitak0456@gmail.com"><img src="https://img.shields.io/badge/Email-0B0C2A?style=for-the-badge&logo=gmail&logoColor=D4AF37"/></a>
-<a href="https://www.linkedin.com/in/harshita-kumar-arora/"><img src="https://img.shields.io/badge/LinkedIn-0B0C2A?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/></a>
-<a href="https://github.com/Harshita445"><img src="https://img.shields.io/badge/GitHub-0B0C2A?style=for-the-badge&logo=github&logoColor=D4AF37"/></a>
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B4E,50:1B1B3A,100:0B0C2A&height=100&section=footer"/>
-
-<div align="center">
-<sub>✦ thanks for reading this far ✦</sub>
-</div>
+<p align="center"><sub>✦ thanks for walking through ✦</sub></p>
